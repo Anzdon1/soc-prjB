@@ -1,0 +1,76 @@
+    CC esplink
+CPU_ARCH=ariane DESIGN_PATH=/home/jenna/projectB/assignment/xilinx-vc707-xc7vx485t-fast ESP_ROOT=/home/esp DRIVERS=/home/esp/soft/common/drivers BUILD_PATH=/home/jenna/projectB/assignment/xilinx-vc707-xc7vx485t-fast/soft-build/ariane CACHELINE_WIDTH=128 make -C /home/esp/soft/common/drivers/baremetal/probe 
+make[1]: Entering directory '/home/esp/soft/common/drivers/baremetal/probe'
+make[1]: Nothing to be done for 'target'.
+make[1]: Leaving directory '/home/esp/soft/common/drivers/baremetal/probe'
+    CC /home/jenna/projectB/assignment/xilinx-vc707-xc7vx485t-fast/soft-build/ariane/systest.exe
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: /tmp/ccN7lX1N.o: in function `BertAttention':
+systest.c:(.text+0x122): undefined reference to `aligned_malloc'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text+0x12c): undefined reference to `aligned_malloc'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text+0x138): undefined reference to `aligned_malloc'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text+0x166): undefined reference to `aligned_malloc'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text+0x174): undefined reference to `aligned_malloc'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: /tmp/ccN7lX1N.o: in function `.L0 ':
+systest.c:(.text.startup+0x52): undefined reference to `probe'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0x7a): undefined reference to `ioread32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0x8a): undefined reference to `ioread32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0xa8): undefined reference to `probe'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0xce): undefined reference to `ioread32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0xde): undefined reference to `ioread32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0xfc): undefined reference to `probe'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0x120): undefined reference to `ioread32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0x130): undefined reference to `ioread32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0x19e): undefined reference to `aligned_malloc'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: /tmp/ccN7lX1N.o: in function `.L203':
+systest.c:(.text.startup+0x1ba): undefined reference to `aligned_malloc'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: /tmp/ccN7lX1N.o: in function `.L0 ':
+systest.c:(.text.startup+0x1fe): undefined reference to `aligned_malloc'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0x20c): undefined reference to `aligned_malloc'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0x218): undefined reference to `aligned_malloc'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: /tmp/ccN7lX1N.o:systest.c:(.text.startup+0x226): more undefined references to `aligned_malloc' follow
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: /tmp/ccN7lX1N.o: in function `.L130':
+systest.c:(.text.startup+0x82e): undefined reference to `iowrite32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: /tmp/ccN7lX1N.o: in function `.L131':
+systest.c:(.text.startup+0x83c): undefined reference to `iowrite32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0x84a): undefined reference to `iowrite32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0x858): undefined reference to `iowrite32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: /tmp/ccN7lX1N.o: in function `.L132':
+systest.c:(.text.startup+0x868): undefined reference to `iowrite32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: /tmp/ccN7lX1N.o:systest.c:(.text.startup+0x878): more undefined references to `iowrite32' follow
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: /tmp/ccN7lX1N.o: in function `.L132':
+systest.c:(.text.startup+0x8e6): undefined reference to `esp_flush'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0x900): undefined reference to `iowrite32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0x90c): undefined reference to `ioread32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0x924): undefined reference to `iowrite32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: /tmp/ccN7lX1N.o: in function `.L138':
+systest.c:(.text.startup+0xa38): undefined reference to `iowrite32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0xa46): undefined reference to `iowrite32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0xa54): undefined reference to `iowrite32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: /tmp/ccN7lX1N.o: in function `.L139':
+systest.c:(.text.startup+0xa62): undefined reference to `iowrite32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: /tmp/ccN7lX1N.o:systest.c:(.text.startup+0xa72): more undefined references to `iowrite32' follow
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: /tmp/ccN7lX1N.o: in function `.L140':
+systest.c:(.text.startup+0xb06): undefined reference to `esp_flush'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0xb20): undefined reference to `iowrite32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0xb2c): undefined reference to `ioread32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0xb3e): undefined reference to `iowrite32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: /tmp/ccN7lX1N.o: in function `.L141':
+systest.c:(.text.startup+0xba2): undefined reference to `iowrite32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0xbb0): undefined reference to `iowrite32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: /tmp/ccN7lX1N.o: in function `.L142':
+systest.c:(.text.startup+0xbbe): undefined reference to `iowrite32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0xbcc): undefined reference to `iowrite32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: /tmp/ccN7lX1N.o:systest.c:(.text.startup+0xbdc): more undefined references to `iowrite32' follow
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: /tmp/ccN7lX1N.o: in function `.L143':
+systest.c:(.text.startup+0xc6a): undefined reference to `esp_flush'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0xc84): undefined reference to `iowrite32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0xc90): undefined reference to `ioread32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0xca2): undefined reference to `iowrite32'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: /tmp/ccN7lX1N.o: in function `.L0 ':
+systest.c:(.text.startup+0xe6e): undefined reference to `sub_monitor_vals'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0xe94): undefined reference to `aligned_free'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0xe9e): undefined reference to `aligned_free'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0xeb0): undefined reference to `esp_monitor'
+/opt/riscv/lib/gcc/riscv64-unknown-elf/8.3.0/../../../../riscv64-unknown-elf/bin/ld: systest.c:(.text.startup+0xec6): undefined reference to `esp_monitor'
+collect2: error: ld returned 1 exit status
+make: *** [/home/esp/utils/make/ariane.mk:102: /home/jenna/projectB/assignment/xilinx-vc707-xc7vx485t-fast/soft-build/ariane/systest.exe] Error 1
